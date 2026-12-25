@@ -1,0 +1,14 @@
+PMO Project Plan
+
+Project Name: Office Inventory Management
+
+Objective:
+Track office equipment and maintain inventory records.
+
+Tasks:
+1. Collect inventory details.
+2. Verify available assets.
+3. Update inventory records.
+4. Share updates with the global team.
+
+Status: In Progress
